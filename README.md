@@ -164,6 +164,7 @@ Every accepted submission includes:
 | [0022-generate-parentheses](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0657-robot-return-to-origin](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0657-robot-return-to-origin) |
 | [1108-defanging-an-ip-address](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
@@ -405,6 +406,7 @@ Every accepted submission includes:
 | [0032-longest-valid-parentheses](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0055-jump-game) |
+| [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -463,6 +465,7 @@ Every accepted submission includes:
 | [0046-permutations](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0052-n-queens-ii) |
+| [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0980-unique-paths-iii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
