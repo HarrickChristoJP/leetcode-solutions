@@ -1,23 +1,14 @@
-
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-        int a = 0, b = 0;
-
-        for (int j = 0; j < t.length(); j++) {
-
-            if (b < s.length() && s.charAt(b) == t.charAt(j)) {
-                b++;
-            }
-
-            b = Math.max(b, a + 1);
-
-            if (a < s.length() && s.charAt(a) == t.charAt(j)) {
-                a++;
-            }
-
-            if (b >= s.length()) return true;
+        if(s.length() > t.length()) return false;
+        int i=0, j=0, m=s.length();
+        for(int k=0;k<t.length();k++){
+            char ch=t.charAt(k);
+            if(s.charAt(i)==(ch)) i++;
+            i=Math.max(i, j+1);
+            if(s.charAt(j)==(ch)) j++;
+            if(i==m || j==m) return true;
         }
-
         return false;
     }
 }
