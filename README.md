@@ -156,6 +156,7 @@ Every accepted submission includes:
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [3794-reverse-string-prefix](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
+| [3983-subsequence-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -178,6 +179,7 @@ Every accepted submission includes:
 | [3794-reverse-string-prefix](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
 | [3894-traffic-signal-color](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+| [3983-subsequence-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
