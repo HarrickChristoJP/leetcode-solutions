@@ -231,6 +231,7 @@ Every accepted submission includes:
 | [0238-product-of-array-except-self](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -426,6 +427,7 @@ Every accepted submission includes:
 | [0055-jump-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
+| [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
 | [1143-longest-common-subsequence](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 ## Monotonic Stack
 |  |
@@ -535,6 +537,7 @@ Every accepted submission includes:
 | [0130-surrounded-regions](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Tree
 |  |
@@ -596,4 +599,12 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
