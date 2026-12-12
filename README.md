@@ -121,6 +121,7 @@ Every accepted submission includes:
 | [0507-perfect-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1492-the-kth-factor-of-n](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [1512-number-of-good-pairs](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2235-add-two-integers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2235-add-two-integers) |
@@ -463,6 +464,7 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0204-count-primes) |
+| [1492-the-kth-factor-of-n](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2413-smallest-even-multiple](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bracket Sequences
@@ -639,4 +641,8 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
