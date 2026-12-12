@@ -131,6 +131,7 @@ Every accepted submission includes:
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3945-digit-frequency-score) |
@@ -264,6 +265,7 @@ Every accepted submission includes:
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
 | [3925-concatenate-array-with-reverse](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
@@ -358,6 +360,7 @@ Every accepted submission includes:
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
@@ -607,6 +610,7 @@ Every accepted submission includes:
 | ------- |
 | [0055-jump-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Longest Common Subsequence
 |  |
 | ------- |
