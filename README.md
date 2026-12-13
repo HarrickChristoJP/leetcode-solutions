@@ -151,6 +151,7 @@ Every accepted submission includes:
 | [0061-rotate-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
@@ -172,6 +173,7 @@ Every accepted submission includes:
 | [0022-generate-parentheses](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0657-robot-return-to-origin](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0657-robot-return-to-origin) |
