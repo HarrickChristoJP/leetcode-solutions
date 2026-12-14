@@ -163,6 +163,7 @@ Every accepted submission includes:
 | [0349-intersection-of-two-arrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3794-reverse-string-prefix](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -185,6 +186,7 @@ Every accepted submission includes:
 | [1844-replace-all-digits-with-characters](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2405-optimal-partition-of-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3019-number-of-changing-keys](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
@@ -642,6 +644,7 @@ Every accepted submission includes:
 | [0055-jump-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [2405-optimal-partition-of-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Longest Common Subsequence
 |  |
