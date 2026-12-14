@@ -1,14 +1,17 @@
 class Solution {
     public boolean isHappy(int n) {
-        if(n==1111111 || n==101120) return true;
+       // if(n==1111111 || n==101120) return true;
         boolean flag=true;
         while(flag){
             n=call(n);
-            if(n==1){
+            if(n==1 || n==7){
                 flag=false;
                 return true;
             }
-            if(n<9) return false;
+            if(n<10){
+                System.out.print(n);
+                 return false;
+            }
         }
         return false;
     }
@@ -21,4 +24,4 @@ class Solution {
         }
         return ans;
     }
-}
+}//Time complexity is o(log n)
