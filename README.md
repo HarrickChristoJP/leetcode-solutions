@@ -282,6 +282,7 @@ Every accepted submission includes:
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3731-find-missing-elements](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -425,6 +426,7 @@ Every accepted submission includes:
 | [0303-range-sum-query-immutable](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -477,6 +479,7 @@ Every accepted submission includes:
 | [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
 | [1143-longest-common-subsequence](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Monotonic Stack
 |  |
@@ -678,4 +681,8 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
