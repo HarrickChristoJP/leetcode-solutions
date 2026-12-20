@@ -280,6 +280,7 @@ Every accepted submission includes:
 | [1992-find-all-groups-of-farmland](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -347,6 +348,7 @@ Every accepted submission includes:
 | [0145-binary-tree-postorder-traversal](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0682-baseball-game) |
+| [2104-sum-of-subarray-ranges](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Simulation
 |  |
 | ------- |
@@ -497,6 +499,7 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Number Theory
 |  |
 | ------- |
