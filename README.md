@@ -163,6 +163,7 @@ Every accepted submission includes:
 | [0344-reverse-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0455-assign-cookies) |
+| [0541-reverse-string-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3794-reverse-string-prefix](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
@@ -181,6 +182,7 @@ Every accepted submission includes:
 | [0125-valid-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0657-robot-return-to-origin](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0657-robot-return-to-origin) |
 | [1108-defanging-an-ip-address](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
