@@ -168,6 +168,7 @@ Every accepted submission includes:
 | [0541-reverse-string-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -292,6 +293,7 @@ Every accepted submission includes:
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3467-transform-array-by-parity](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -325,6 +327,7 @@ Every accepted submission includes:
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -412,6 +415,7 @@ Every accepted submission includes:
 | [0628-maximum-product-of-three-numbers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3467-transform-array-by-parity](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
