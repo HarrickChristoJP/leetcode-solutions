@@ -1,7 +1,6 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
         Set<Integer> hash=new HashSet<>();
-        List<Integer> ans=new ArrayList<>();
         int n=bulbs.size();
         for(int i=0;i<n;i++){
             int bulb=bulbs.get(i);
@@ -10,7 +9,8 @@ class Solution {
             }
             else hash.add(bulb);
         }
-        for (int value : hash) ans.add(value);
+        List<Integer> ans=new ArrayList<>(hash);
+        //for (int value : hash) ans.add(value);
         Collections.sort(ans);
         return ans;
 
