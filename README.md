@@ -119,6 +119,7 @@ Every accepted submission includes:
 | [0204-count-primes](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0507-perfect-number) |
@@ -748,5 +749,22 @@ Every accepted submission includes:
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
