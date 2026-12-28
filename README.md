@@ -310,6 +310,7 @@ Every accepted submission includes:
 | [3842-toggle-light-bulbs](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -471,6 +472,7 @@ Every accepted submission includes:
 | [1480-running-sum-of-1d-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2574-left-and-right-sum-differences](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
 | ------- |
