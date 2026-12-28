@@ -126,6 +126,7 @@ Every accepted submission includes:
 | [0507-perfect-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1492-the-kth-factor-of-n](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [1512-number-of-good-pairs](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
@@ -276,6 +277,7 @@ Every accepted submission includes:
 | [0682-baseball-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0980-unique-paths-iii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -534,6 +536,7 @@ Every accepted submission includes:
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0322-coin-change](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0322-coin-change) |
+| [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
 | [1143-longest-common-subsequence](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -757,10 +760,12 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
+| [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
+| [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -769,4 +774,8 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0292-nim-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
