@@ -123,6 +123,7 @@ Every accepted submission includes:
 | [0319-bulb-switcher](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0342-power-of-four) |
+| [0390-elimination-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0390-elimination-game) |
 | [0507-perfect-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
@@ -528,6 +529,7 @@ Every accepted submission includes:
 | [0234-palindrome-linked-list](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0342-power-of-four) |
+| [0390-elimination-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0390-elimination-game) |
 ## Dynamic Programming
 |  |
 | ------- |
