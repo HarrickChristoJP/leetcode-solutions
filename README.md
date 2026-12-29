@@ -309,6 +309,7 @@ Every accepted submission includes:
 | [3467-transform-array-by-parity](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3668-restore-finishing-order](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3668-restore-finishing-order) |
 | [3701-compute-alternating-sum](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3731-find-missing-elements) |
@@ -418,6 +419,7 @@ Every accepted submission includes:
 | [0980-unique-paths-iii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Sorting
 |  |
 | ------- |
@@ -543,6 +545,7 @@ Every accepted submission includes:
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Monotonic Stack
 |  |
@@ -779,4 +782,16 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0877-stone-game) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
