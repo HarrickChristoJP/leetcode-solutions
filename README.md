@@ -124,6 +124,7 @@ Every accepted submission includes:
 | [0326-power-of-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0390-elimination-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0390-elimination-game) |
+| [0504-base-7](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
@@ -191,6 +192,7 @@ Every accepted submission includes:
 | [0125-valid-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0504-base-7](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [0657-robot-return-to-origin](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0657-robot-return-to-origin) |
 | [1108-defanging-an-ip-address](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
