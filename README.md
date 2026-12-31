@@ -123,6 +123,7 @@ Every accepted submission includes:
 | [0319-bulb-switcher](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0390-elimination-game](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0390-elimination-game) |
 | [0504-base-7](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0507-perfect-number) |
@@ -353,6 +354,7 @@ Every accepted submission includes:
 | [0268-missing-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
