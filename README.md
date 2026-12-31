@@ -206,6 +206,7 @@ Every accepted submission includes:
 | [2053-kth-distinct-string-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2405-optimal-partition-of-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3019-number-of-changing-keys](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3019-number-of-changing-keys) |
@@ -307,6 +308,7 @@ Every accepted submission includes:
 | [2053-kth-distinct-string-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2574-left-and-right-sum-differences) |
@@ -369,6 +371,7 @@ Every accepted submission includes:
 | [1512-number-of-good-pairs](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -450,6 +453,7 @@ Every accepted submission includes:
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1859-sorting-the-sentence](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3467-transform-array-by-parity](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
