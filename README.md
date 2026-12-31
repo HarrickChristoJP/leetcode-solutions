@@ -205,6 +205,7 @@ Every accepted submission includes:
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2405-optimal-partition-of-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
@@ -370,6 +371,7 @@ Every accepted submission includes:
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
