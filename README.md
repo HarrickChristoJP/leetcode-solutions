@@ -352,6 +352,7 @@ Every accepted submission includes:
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0367-valid-perfect-square) |
@@ -832,4 +833,8 @@ Every accepted submission includes:
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/HarrickChristoJP/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End--> lets work with the readme.md of this
